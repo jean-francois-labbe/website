@@ -5,10 +5,10 @@
 # in the templates via {{ site.metadata.myvariable }}.
 
 title: Jean-François Labbé
-tagline: Efficient software developer
+tagline: Lead Ruby on Rails developer
 author: Jean-François Labbé
 
-description: Jean-François Labbé - Full Stack web development, consultant, specializing in Ruby on Rails and JavaScript. Experienced in building scalable and performant APIs for startups and refactoring legacy codebases. Blogging about web developer stuff.
+description: Jean-François Labbé - Lead Ruby on Rails developer and freelance consultant in Rennes, France. Leads the Rails platform at Nobi and contributes to Ruby on Rails. Experienced in building scalable applications and refactoring legacy codebases. Blogging about web development.
 
 # Disable as it breaks cloudflare analytics
 enable_hotwire: false
