@@ -1,4 +1,5 @@
 ---
+description: "CV of Jean-François Labbé, lead Ruby on Rails developer in Rennes, France. Leads the Rails platform at Nobi, Ruby on Rails contributor, DevOps background."
 title: CV
 permalink: /cv-en.html
 layout: cv
@@ -6,7 +7,7 @@ layout: cv
 <div class="w-full">
   <div class="flex flex-wrap justify-end max-w-4xl gap-2 px-6 mx-auto mt-4 print:hidden">
   <a class="px-3 py-1 text-center text-blue-800 bg-blue-100 rounded" href="/cv.html">Version française</a>
-  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="toggle_long_cv_elements(this)">Show short version</button>
+  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="toggle_long_cv_elements(this)">Show long version</button>
   <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="window.print()">
     <svg class="inline-block w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>Print</button>
   </div>
@@ -20,7 +21,7 @@ layout: cv
         <p class="text-gray-500">35000 Rennes • France • <a class="text-blue-500 hover:underline" href="https://www.linkedin.com/in/jeanfrancoislabbe/">linkedin.com/in/jeanfrancoislabbe</a> • <a class="text-blue-500 hover:underline" href="https://www.jean-francois-labbe.com">jean-francois-labbe.com</a></p>
       </header>
 
-      <section data-short-cv="hidden">
+      <section class="hidden" data-short-cv="hidden">
         <h2 class="mt-4 text-2xl font-medium text-gray-800">Technical skills</h2>
         <p class="ml-4">
           Programming: Ruby, Ruby on Rails, Hotwire (Turbo, Stimulus), Java, JavaScript, C, Bash
@@ -32,7 +33,7 @@ layout: cv
           Tools: Git/GitHub/GitLab, Jenkins, continuous deployment, ShapeUp / SCRUM
         </p>
       </section>
-      <section data-short-cv="hidden">
+      <section class="hidden" data-short-cv="hidden">
         <h2 class="mt-4 text-2xl font-medium text-gray-800">
           Business skills
         </h2>
@@ -129,7 +130,7 @@ layout: cv
             <li>
               Faster delivery and better quality of deployed features
             </li>
-            <ul class="pl-8 list-square" data-short-cv="hidden">
+            <ul class="pl-8 list-square hidden" data-short-cv="hidden">
               <li>
                 Rewrote the Ansible playbooks
               </li>
@@ -152,7 +153,7 @@ layout: cv
             <li>
               Training and continuous improvement of the development team:
             </li>
-            <ul class="pl-8 list-square" data-short-cv="hidden">
+            <ul class="pl-8 list-square hidden" data-short-cv="hidden">
               <li>
                 Git workflow
               </li>
@@ -169,7 +170,7 @@ layout: cv
             <li>
               Feedback
             </li>
-            <ul class="pl-8 list-square" data-short-cv="hidden">
+            <ul class="pl-8 list-square hidden" data-short-cv="hidden">
               <li>
                 Built a customer management dashboard
               </li>
@@ -180,7 +181,7 @@ layout: cv
             <li>
               Studied the migration from Rancher to Kubernetes: proof of concept and report
             </li>
-            <ul class="pl-8 list-square" data-short-cv="hidden">
+            <ul class="pl-8 list-square hidden" data-short-cv="hidden">
               <li>
                 Deployment of review environments
               </li>
@@ -224,7 +225,7 @@ layout: cv
           <h4 class="text-lg font-medium">
             Open source web application developer and DevOps for IHE-Europe
           </h4>
-          <ul class="pl-8 list-disc" data-short-cv="hidden">
+          <ul class="pl-8 list-disc hidden" data-short-cv="hidden">
             <li>
               Design, development, testing, documentation, deployment
             </li>
@@ -235,7 +236,7 @@ layout: cv
           <h4 class="text-lg font-medium">
             Embedded engineer and project manager
           </h4>
-          <ul class="pl-8 list-disc" data-short-cv="hidden">
+          <ul class="pl-8 list-disc hidden" data-short-cv="hidden">
             <li>
               Built a Matlab program that generates test cases from a Simulink model
             </li>
@@ -294,10 +295,10 @@ layout: cv
   </div>
   <script>
     function toggle_long_cv_elements(element){
-      if (element.innerHTML == "Show short version") {
-        element.innerHTML = "Show long version";
-      } else {
+      if (element.innerHTML == "Show long version") {
         element.innerHTML = "Show short version";
+      } else {
+        element.innerHTML = "Show long version";
       }
       long_cv_elements = document.querySelectorAll('[data-short-cv]');
       long_cv_elements.forEach((t) => t.classList.toggle("hidden"));

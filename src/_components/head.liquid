@@ -5,13 +5,18 @@
 
 {% feed_meta %}
 
-<meta name="description" content="{{ metadata.description }}" />
+{% capture page_description %}{% if description %}{{ description }}{% elsif summary %}{{ summary }}{% else %}{{ metadata.description }}{% endif %}{% endcapture %}
+<meta name="description" content="{{ page_description | strip | escape }}" />
+<link rel="canonical" href="https://www.jean-francois-labbe.com{{ path }}" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="{{ metadata.title | escape }}" />
+<meta property="og:url" content="https://www.jean-francois-labbe.com{{ path }}" />
 <meta property="og:title" content="{% if resource_title != "Index" %}{{ resource_title | escape }} | {% endif %}{{ metadata.title | escape }}: {{ metadata.tagline | escape }}" />
-<meta property="og:description" content="{{ metadata.description }}" />
-<meta property="og:image" content="https://www.jean-francois-labbe.com/images/jflab-logo.png" />
-<meta name="twitter:card" content="summary" />
+<meta property="og:description" content="{{ page_description | strip | escape }}" />
+<meta property="og:image" content="https://www.jean-francois-labbe.com/images/og-card.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
 
   {% if environment == "production" %}
     <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0859ae00aa7a48cc8ab4511a6c81214d"}'></script><!-- End Cloudflare Web Analytics -->
@@ -24,7 +29,6 @@
 
   <link rel="stylesheet" href="{% asset_path css %}" />
 
-  <script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.7.3/dist/alpine.min.js" defer></script>
 
   <!-- <script src="{% webpack_path js %}" defer></script> -->
 

@@ -1,4 +1,5 @@
 ---
+description: "CV de Jean-François Labbé, lead développeur Ruby on Rails à Rennes. Plateforme Rails de Nobi, contributeur Ruby on Rails, DevOps."
 title: CV
 permalink: /cv.html
 layout: cv
@@ -7,7 +8,7 @@ lang: fr
 <div class="w-full">
   <div class="flex flex-wrap justify-end max-w-4xl gap-2 px-6 mx-auto mt-4 print:hidden">
   <a class="px-3 py-1 text-center text-blue-800 bg-blue-100 rounded" href="/cv-en.html">English version</a>
-  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="toggle_long_cv_elements(this)">Voir la version courte</button>
+  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="toggle_long_cv_elements(this)">Voir la version longue</button>
   <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="window.print()">
     <svg class="inline-block w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>Imprimer</button>
   </div>
@@ -21,7 +22,7 @@ lang: fr
         <p class="text-gray-500">35000 Rennes • France • <a class="text-blue-500 hover:underline" href="https://www.linkedin.com/in/jeanfrancoislabbe/">linkedin.com/in/jeanfrancoislabbe</a> • <a class="text-blue-500 hover:underline" href="https://www.jean-francois-labbe.com">jean-francois-labbe.com</a></p>
       </header>
 
-      <section data-short-cv="hidden">
+      <section class="hidden" data-short-cv="hidden">
         <h2 class="mt-4 text-2xl font-medium text-gray-800">Compétences Techniques</h2>
         <p class="ml-4">
           Programmation : Ruby, Ruby on Rails, Hotwire (Turbo, Stimulus), Java, JavaScript, C, Bash
@@ -33,7 +34,7 @@ lang: fr
           Outils : Git/GitHub/GitLab, Jenkins, déploiement continu, ShapeUp / SCRUM
         </p>
       </section>
-      <section data-short-cv="hidden">
+      <section class="hidden" data-short-cv="hidden">
         <h2 class="mt-4 text-2xl font-medium text-gray-800">
           Compétences Métier
         </h2>
@@ -130,7 +131,7 @@ lang: fr
             <li>
               Accélération de la livraison et amélioration de la qualité des fonctionnalités déployées
             </li>
-            <ul class="pl-8 list-square" data-short-cv="hidden">
+            <ul class="pl-8 list-square hidden" data-short-cv="hidden">
               <li>
                 Ré-écriture des Playbooks Ansible
               </li>
@@ -153,7 +154,7 @@ lang: fr
             <li>
               Formation et amélioration continue de l’équipe de développeurs :
             </li>
-            <ul class="pl-8 list-square" data-short-cv="hidden">
+            <ul class="pl-8 list-square hidden" data-short-cv="hidden">
               <li>
                 Workflow Git
               </li>
@@ -170,7 +171,7 @@ lang: fr
             <li>
               Feedback
             </li>
-            <ul class="pl-8 list-square" data-short-cv="hidden">
+            <ul class="pl-8 list-square hidden" data-short-cv="hidden">
               <li>
                 Création d’un dashboard de gestion des clients
               </li>
@@ -181,7 +182,7 @@ lang: fr
             <li>
               Étude de la migration de Rancher vers Kubernetes : PoC et rédaction de rapport
             </li>
-            <ul class="pl-8 list-square" data-short-cv="hidden">
+            <ul class="pl-8 list-square hidden" data-short-cv="hidden">
               <li>
                 Déploiement des environnements de review
               </li>
@@ -225,7 +226,7 @@ lang: fr
           <h4 class="text-lg font-medium">
             Développeur d’application Web open source et DevOps pour IHE-europe
           </h4>
-          <ul class="pl-8 list-disc" data-short-cv="hidden">
+          <ul class="pl-8 list-disc hidden" data-short-cv="hidden">
             <li>
               Conception, développement, test, documentation, déploiement
             </li>
@@ -236,7 +237,7 @@ lang: fr
           <h4 class="text-lg font-medium">
             Ingénieur embarqué et chef de projet
           </h4>
-          <ul class="pl-8 list-disc" data-short-cv="hidden">
+          <ul class="pl-8 list-disc hidden" data-short-cv="hidden">
             <li>
               Création d’un programme Matlab de génération de cas de tests à partir d’un modèle Simulink
             </li>
@@ -295,10 +296,10 @@ lang: fr
   </div>
   <script>
     function toggle_long_cv_elements(element){
-      if (element.innerHTML == "Voir la version courte") {
-        element.innerHTML = "Voir la version longue";
-      } else {
+      if (element.innerHTML == "Voir la version longue") {
         element.innerHTML = "Voir la version courte";
+      } else {
+        element.innerHTML = "Voir la version longue";
       }
       long_cv_elements = document.querySelectorAll('[data-short-cv]');
       long_cv_elements.forEach((t) => t.classList.toggle("hidden"));

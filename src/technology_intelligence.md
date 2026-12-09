@@ -1,6 +1,7 @@
 ---
+description: "How a lead Ruby on Rails developer keeps up with technology: the blogs, newsletters, podcasts and screencasts worth following."
 layout: prose
-title: Technology Intelligence
+title: Tech watch
 ---
 
 # Technology Intelligence

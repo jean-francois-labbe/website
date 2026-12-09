@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="{{ resource.data.lang | default: 'en' }}">
   <head>
-    {% render "head", metadata: site.metadata, title: resource.data.title, environment: bridgetown.environment %}
+    {% render "head", metadata: site.metadata, title: resource.data.title, description: resource.data.description, summary: resource.data.summary, path: resource.relative_url, environment: bridgetown.environment %}
   </head>
   <body>
     {{ content }}

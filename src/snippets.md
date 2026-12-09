@@ -1,4 +1,6 @@
 ---
+title: Snippets
+description: "Short Ruby and Rails snippets worth keeping: query scoping, validation contexts, gem configuration, option parsing, debugging."
 layout: prose
 ---
 

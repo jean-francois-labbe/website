@@ -1,4 +1,5 @@
 ---
+description: "The books that shaped how Jean-François Labbé writes software and runs projects: legacy code, object-oriented design, DDD, TDD, Basecamp."
 title: Best books
 layout: prose
 ---
