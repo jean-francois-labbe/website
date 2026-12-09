@@ -15,7 +15,7 @@ Instead of this
 ```ruby
 Post
   .joins(:category).where(categories: {name: "ruby"})
-  .or(Post.joins(:category).where(categories: {name: "rails"})
+  .or(Post.joins(:category).where(categories: {name: "rails"}))
 ```
 
 Do this
@@ -23,7 +23,7 @@ Do this
 ```ruby
 Post.joins(:category).scoping do
   Post.where(categories: {name: "ruby"})
-    .or(Post.where(categories: {name: "rails"})
+    .or(Post.where(categories: {name: "rails"}))
 end
 ```
 
@@ -34,7 +34,7 @@ end
 class Ticket < ActiveRecord::Base
   belongs_to :user
 
-  validate :user_cant_be_blacklisted, on: :confirmation
+  validate :user_cant_be_blocked, on: :confirmation
 
   def confirm
     update confirmed: true if confirmable?
@@ -45,8 +45,8 @@ class Ticket < ActiveRecord::Base
   end
 
   private
-    def user_cant_be_blacklisted
-      errors.add :user, "user is blacklisted" if user.blacklisted?
+    def user_cant_be_blocked
+      errors.add :user, "is blocked" if user.blocked?
     end
 end
 
@@ -107,7 +107,7 @@ parser.parse!(into: options)
 ### Great url query builder
 ```ruby
 options = {}
-base_url = "http://api.icndb.com/jokes/random"
+base_url = "https://api.example.com/jokes/random"
 base_url += "/#{options.fetch(:random)}" if options.key?(:random)
 uri = URI(base_url)
 query = {

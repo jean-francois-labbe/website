@@ -26,7 +26,7 @@ This is not the case when exploring a new
 language, you just learn to do things you already know differently.
 
 Beware of **Hype-driven**, you'll always need to try this new shiny thing, it may be tempting at first, it is a bad bet in the
-long rung. You'll have a hard time maintaining a project that uses libraries requiring constant updates and handling deprecation.
+long run. You'll have a hard time maintaining a project that uses libraries requiring constant updates and handling deprecation.
 **Hype-driven** libraries grow and disappear rapidly.
 
 ## How to do it?
@@ -62,7 +62,7 @@ Here is the list of technical blog I follow using [Feedly](https://feedly.com){:
 
 #### Web dev (mostly rails)
 *  [Martian Chronicles, Evil Martians’ team blog](https://evilmartians.com/chronicles){:target='_blank'}
-*  [Planet Argon Blog](http://blog.planetargon.com/feed.rss){:target="_blank"}
+*  [Planet Argon Blog](https://blog.planetargon.com/){:target="_blank"}
 *  [Hongli Lai](https://www.joyfulbikeshedding.com/blog){:target="_blank"}
 *  [RubyTapas](https://www.rubytapas.com){:target="_blank"}
 *  [Tender Lovemaking](http://tenderlovemaking.com/){:target="_blank"}
@@ -122,7 +122,6 @@ Here is the list of technical blog I follow using [Feedly](https://feedly.com){:
 *  [dankim.org](http://dankim.org){:target="_blank"}
 *  [Josh Software](https://blog.joshsoftware.com){:target="_blank"}
 *  [Blog - Sandi Metz](https://sandimetz.com/blog/){:target="_blank"}
-*  [Love the Problem - Medium](https://blog.leanstack.com){:target="_blank"}
 *  [Feltpresence.com](http://feltpresence.com){:target="_blank"}
 *  [Heroku](http://blog.heroku.com){:target="_blank"}
 *  [Articles](https://justinjackson.ca){:target="_blank"}
@@ -150,7 +149,7 @@ Here is the list of technical blog I follow using [Feedly](https://feedly.com){:
 *  [Think Fractional](https://thinkfractional.blog/){:target="_blank"}
 
 #### DevOps
-*  [High Scalability](http://highscalability.com/blog/){:target="_blank"}
+*  [High Scalability](https://highscalability.com/){:target="_blank"}
 *  [GitLab](https://about.gitlab.com/blog/){:target="_blank"}
 *  [Liz Keogh, lunivore](https://lizkeogh.com){:target="_blank"}
 *  [the agile admin](https://theagileadmin.com){:target="_blank"}
@@ -192,9 +191,9 @@ I don't listen to all of them.
 * Rails with jason
 * Ruby rogues
 * Ruby on rails podcast
-* build your SASS (by transistor fm makers)
-* full stack radio (by adam watham)
-* founder quest (by honeybadger makers
+* Build your SaaS (by the Transistor.fm makers)
+* Full Stack Radio (by Adam Wathan)
+* FounderQuest (by the Honeybadger makers)
 * maintainable
 * indiehackers
 

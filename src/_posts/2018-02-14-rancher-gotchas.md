@@ -8,6 +8,9 @@ image: /images/rancher.jpg
 main_image_description: Traps
 ---
 
+*Update 2026: this is about Rancher 1.x and its Cattle orchestrator, both retired since. Rancher 2 runs on Kubernetes.*
+
+
 I've been using [Rancher](https://rancher.com) for one year now with Cattle orchestrator.
 From ci to review env to production, I run everything with Rancher.
 It provides great value and is stable.
