@@ -3,12 +3,14 @@ description: "CV of Jean-François Labbé, lead Ruby on Rails developer in Renne
 title: CV
 permalink: /cv-en.html
 layout: cv
+alternate: /cv
+alternate_lang: fr
 ---
 <div class="w-full">
   <div class="flex flex-wrap justify-end max-w-4xl gap-2 px-6 mx-auto mt-4 print:hidden">
-  <a class="px-3 py-1 text-center text-blue-800 bg-blue-100 rounded" href="/cv.html">Version française</a>
-  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="toggle_long_cv_elements(this)">Show long version</button>
-  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="window.print()">
+  <a class="px-3 py-1 text-center text-gray-900 bg-gray-100 hover:bg-gray-200 rounded" href="/cv.html">Version française</a>
+  <button class="px-3 py-1 text-gray-900 bg-gray-100 hover:bg-gray-200 rounded" onclick="toggle_long_cv_elements(this)">Show long version</button>
+  <button class="px-3 py-1 text-gray-900 bg-gray-100 hover:bg-gray-200 rounded" onclick="window.print()">
     <svg class="inline-block w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>Print</button>
   </div>
   <div class="container max-w-4xl mx-auto antialiased text-gray-900 print:m-0 print:bg-white cv">
@@ -18,7 +20,7 @@ layout: cv
           Jean-François Labbé
         </h1>
         <p class="text-xl font-medium">Lead Ruby on Rails developer & DevOps engineer</p>
-        <p class="text-gray-500">35000 Rennes • France • <a class="text-blue-500 hover:underline" href="https://www.linkedin.com/in/jeanfrancoislabbe/">linkedin.com/in/jeanfrancoislabbe</a> • <a class="text-blue-500 hover:underline" href="https://www.jean-francois-labbe.com">jean-francois-labbe.com</a></p>
+        <p class="text-gray-500">35000 Rennes • France • <a class="text-red-600 hover:underline" href="https://www.linkedin.com/in/jeanfrancoislabbe/">linkedin.com/in/jeanfrancoislabbe</a> • <a class="text-red-600 hover:underline" href="https://www.jean-francois-labbe.com">jean-francois-labbe.com</a></p>
       </header>
 
       <section class="hidden" data-short-cv="hidden">
@@ -51,11 +53,11 @@ layout: cv
         Education
       </h2>
       <section class="ml-4">
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
+        <h3 class="mt-3 mb-1 text-xl text-gray-900">
           2009 - ESEO - Master of Engineering in computer science and electronics
         </h3>
         Specialized in embedded systems and automation
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
+        <h3 class="mt-3 mb-1 text-xl text-gray-900">
           2004 - Lycée Les Rimains - Baccalauréat Sciences et Techniques Industrielles
         </h3>
         Technical baccalaureate in electrical and electronics engineering
@@ -74,8 +76,8 @@ layout: cv
         Professional experience
       </h2>
       <section class="ml-4">
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Lead Ruby on Rails developer - <span class="text-base text-gray-500">Nobi, through JFLAB, since February 2022</span>
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          Lead Ruby on Rails developer <span class="text-base text-gray-500 whitespace-nowrap">Nobi, through JFLAB, since February 2022</span>
         </h3>
         <article class="ml-4">
           <p>
@@ -85,16 +87,16 @@ layout: cv
             Tools: Ruby on Rails, Hotwire, Postgresql, RabbitMQ, Redis, Sidekiq, Docker, Kubernetes
           </p>
         </article>
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Ruby on Rails contributor - <span class="text-base text-gray-500">Since 2020</span>
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          Ruby on Rails contributor <span class="text-base text-gray-500 whitespace-nowrap">Since 2020</span>
         </h3>
         <article class="ml-4">
           <p>
-            <a class="text-blue-500 hover:underline" href="https://contributors.rubyonrails.org/contributors/jean-francois-labbe/commits">Contributions to the framework</a>: guides and documentation, and Active Record enum definitions with symbol values.
+            <a class="text-red-600 hover:underline" href="https://contributors.rubyonrails.org/contributors/jean-francois-labbe/commits">Contributions to the framework</a>: guides and documentation, and Active Record enum definitions with symbol values.
           </p>
         </article>
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Freelance lead Ruby on Rails developer - <span class="text-base text-gray-500">JFLAB since July 2018</span>
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          Freelance lead Ruby on Rails developer <span class="text-base text-gray-500 whitespace-nowrap">JFLAB since July 2018</span>
         </h3>
         <article class="ml-4">
           <h4 class="text-lg font-medium">
@@ -116,11 +118,11 @@ layout: cv
             StimulusJs, Heroku, Docker, Github, CircleCi, ScoutAPM, Rollbar
           </p>
         </article>
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Co-speaker "Développement de micro-services sur Kubernetes" - <span class="text-base text-gray-500">Breizhcamp 2018</span>
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          Co-speaker "Développement de micro-services sur Kubernetes" <span class="text-base text-gray-500 whitespace-nowrap">Breizhcamp 2018</span>
         </h3>
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          DevOps engineer and application architect - <span class="text-base text-gray-500"> Energiency October 2016 - July 2018</span>
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          DevOps engineer and application architect <span class="text-base text-gray-500 whitespace-nowrap">Energiency October 2016 - July 2018</span>
         </h3>
         <article class="ml-4">
           <h4 class="text-lg font-medium">
@@ -212,14 +214,14 @@ layout: cv
             Postgresql / TimescaleDB, MongoDB, JavaScript, Python, Gitlab, Gitlab CI, Agile
           </p>
         </article>
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          1st prize, Startup Weekend Rennes 2016 - <span class="text-base text-gray-500">My Safe Zone</span>
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          1st prize, Startup Weekend Rennes 2016 <span class="text-base text-gray-500 whitespace-nowrap">My Safe Zone</span>
         </h3>
         <article class="ml-4">
           My Safe Zone, an application to store and send sensitive journalistic content encrypted, without leaving any trace on the device
         </article>
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Software engineer specialized in software testing - <span class="text-base text-gray-500">Kereval October 2009 - October 2016</span>
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          Software engineer specialized in software testing <span class="text-base text-gray-500 whitespace-nowrap">Kereval October 2009 - October 2016</span>
         </h3>
         <article class="ml-4">
           <h4 class="text-lg font-medium">
@@ -256,12 +258,12 @@ layout: cv
           </p>
         </article>
 
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Internship - Performance measurement of a real-time OS for the automotive industry - <span class="text-base text-gray-500">Kereval February - September
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          Internship - Performance measurement of a real-time OS for the automotive industry <span class="text-base text-gray-500 whitespace-nowrap">Kereval February - September
             2009</span>
         </h3>
-        <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Internship - Hardware-in-the-loop (HIL) test bench - <span class="text-base text-gray-500">Neopost (NL) May - August 2008</span>
+        <h3 class="flex flex-wrap items-baseline justify-between mt-3 mb-1 text-xl text-gray-900 gap-x-4">
+          Internship - Hardware-in-the-loop (HIL) test bench <span class="text-base text-gray-500 whitespace-nowrap">Neopost (NL) May - August 2008</span>
         </h3>
         <article class="ml-4">
           <p>

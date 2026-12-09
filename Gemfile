@@ -32,3 +32,5 @@ gem 'bridgetown-feed', group: "bridgetown_plugins"
 # Puma is a Rack-compatible server used by Bridgetown
 # (you can optionally limit this to the "development" group)
 gem "puma", "~> 6.4"
+
+gem "bridgetown-sitemap", "~> 3.0", group: :bridgetown_plugins

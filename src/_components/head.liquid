@@ -8,6 +8,10 @@
 {% capture page_description %}{% if description %}{{ description }}{% elsif summary %}{{ summary }}{% else %}{{ metadata.description }}{% endif %}{% endcapture %}
 <meta name="description" content="{{ page_description | strip | escape }}" />
 <link rel="canonical" href="https://www.jean-francois-labbe.com{{ path }}" />
+{% if alternate %}
+<link rel="alternate" hreflang="{{ lang | default: 'en' }}" href="https://www.jean-francois-labbe.com{{ path }}" />
+<link rel="alternate" hreflang="{{ alternate_lang }}" href="https://www.jean-francois-labbe.com{{ alternate }}" />
+{% endif %}
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="{{ metadata.title | escape }}" />
 <meta property="og:url" content="https://www.jean-francois-labbe.com{{ path }}" />
