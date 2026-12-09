@@ -6,6 +6,12 @@
 {% feed_meta %}
 
 <meta name="description" content="{{ metadata.description }}" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="{{ metadata.title | escape }}" />
+<meta property="og:title" content="{% if resource_title != "Index" %}{{ resource_title | escape }} | {% endif %}{{ metadata.title | escape }}: {{ metadata.tagline | escape }}" />
+<meta property="og:description" content="{{ metadata.description }}" />
+<meta property="og:image" content="https://www.jean-francois-labbe.com/images/jflab-logo.png" />
+<meta name="twitter:card" content="summary" />
 
   {% if environment == "production" %}
     <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0859ae00aa7a48cc8ab4511a6c81214d"}'></script><!-- End Cloudflare Web Analytics -->
@@ -14,8 +20,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#14161B">
 
   <link rel="stylesheet" href="{% asset_path css %}" />
 

@@ -4,32 +4,32 @@ permalink: /cv-en.html
 layout: cv
 ---
 <div class="w-full">
-  <div class="flex flex-col float-right print:hidden">
-  <a class="px-3 py-1 mb-2 text-center text-blue-800 bg-blue-100 rounded-left" href="/cv.html">Version française</a>
-  <button class="px-3 py-1 mb-2 text-blue-800 bg-blue-100 rounded-left" onclick="toggle_long_cv_elements(this)">Show short version</button>
-  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded-left" onclick="window.print()">
-    <svg class="inline-block w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>Print This Page</button>
+  <div class="flex flex-wrap justify-end max-w-4xl gap-2 px-6 mx-auto mt-4 print:hidden">
+  <a class="px-3 py-1 text-center text-blue-800 bg-blue-100 rounded" href="/cv.html">Version française</a>
+  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="toggle_long_cv_elements(this)">Show short version</button>
+  <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded" onclick="window.print()">
+    <svg class="inline-block w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>Print</button>
   </div>
   <div class="container max-w-4xl mx-auto antialiased text-gray-900 print:m-0 print:bg-white cv">
     <div class="px-6 py-3 my-4 bg-white rounded print:p-0 print:m-0">
       <header>
-        <h1 class="text-2xl font-medium">
+        <h1 class="text-3xl font-bold">
           Jean-François Labbé
         </h1>
         <p class="text-xl font-medium">Lead Ruby on Rails developer & DevOps engineer</p>
-        <p class="text-gray-500">35000 Rennes • France</p>
+        <p class="text-gray-500">35000 Rennes • France • <a class="text-blue-500 hover:underline" href="https://www.linkedin.com/in/jeanfrancoislabbe/">linkedin.com/in/jeanfrancoislabbe</a> • <a class="text-blue-500 hover:underline" href="https://www.jean-francois-labbe.com">jean-francois-labbe.com</a></p>
       </header>
 
       <section data-short-cv="hidden">
         <h2 class="mt-4 text-2xl font-medium text-gray-800">Technical skills</h2>
         <p class="ml-4">
-          Programming: Ruby, Ruby on Rails, Hotwire (Turbo, Stimulus), Java, Javascript, C, bash
+          Programming: Ruby, Ruby on Rails, Hotwire (Turbo, Stimulus), Java, JavaScript, C, Bash
           <br>
-          DevOps: Linux, docker, kubernetes, ansible, chef, vagrant, git, heroku, nginx, newrelic, rollbar
+          DevOps: Linux, Docker, Kubernetes, Ansible, Chef, Vagrant, Heroku, Nginx, New Relic, Rollbar
           <br>
-          Data: Postgresql/TimescaleDB, Redis, RabbitMQ, Sidekiq, Elasticsearch, MongoDB
+          Data: PostgreSQL/TimescaleDB, Redis, RabbitMQ, Sidekiq, Elasticsearch, MongoDB
           <br>
-          Tools: Git/Github/Gitlab, Jenkins, vagrant/docker, continuous deployment, ShapeUp / SCRUM
+          Tools: Git/GitHub/GitLab, Jenkins, continuous deployment, ShapeUp / SCRUM
         </p>
       </section>
       <section data-short-cv="hidden">
@@ -74,7 +74,7 @@ layout: cv
       </h2>
       <section class="ml-4">
         <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Lead Ruby on Rails developer - <span class="text-base text-gray-500">Nobi, through JFLab, since February 2022</span>
+          Lead Ruby on Rails developer - <span class="text-base text-gray-500">Nobi, through JFLAB, since February 2022</span>
         </h3>
         <article class="ml-4">
           <p>
@@ -89,11 +89,11 @@ layout: cv
         </h3>
         <article class="ml-4">
           <p>
-            <a class="text-blue-500 hover:underline" href="https://contributors.rubyonrails.org/contributors/jean-francois-labbe/commits">11 commits</a>, mostly documentation, plus enum definitions with symbol values.
+            <a class="text-blue-500 hover:underline" href="https://contributors.rubyonrails.org/contributors/jean-francois-labbe/commits">Contributions to the framework</a>: guides and documentation, and Active Record enum definitions with symbol values.
           </p>
         </article>
         <h3 class="mt-3 mb-1 text-xl text-blue-800">
-          Freelance DevOps and lead web developer - <span class="text-base text-gray-500">JFLab since July 2018</span>
+          Freelance lead Ruby on Rails developer - <span class="text-base text-gray-500">JFLAB since July 2018</span>
         </h3>
         <article class="ml-4">
           <h4 class="text-lg font-medium">
@@ -208,7 +208,7 @@ layout: cv
           </ul>
           <p class="text-sm text-gray-500">
             Tools: Ansible, Rancher, Docker, Kubernetes, AWS, Google Cloud, Java, Ruby on Rails,
-            Postgresql / TimescaleDB, MongoDB, Javascript, Python, Gitlab, Gitlab CI, Agile
+            Postgresql / TimescaleDB, MongoDB, JavaScript, Python, Gitlab, Gitlab CI, Agile
           </p>
         </article>
         <h3 class="mt-3 mb-1 text-xl text-blue-800">
