@@ -14,7 +14,7 @@ Displaying data from different models could be challenging if you aim to keep sm
 One simple way to simplify dashboard creation would be to have one specific endpoint per widget
 
 ## Hotwire
-[Hotwire](https://hotwire.dev), a nice present was released on 22 dec 2020.
+[Hotwire](https://hotwired.dev), a nice present was released on 22 dec 2020.
 
 An alternative approach to building modern web applications without using much JavaScript by sending HTML instead of JSON over the wire. This includes our brand-new Turbo framework and pairs with Stimulus 2.0
 

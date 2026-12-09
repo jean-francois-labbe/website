@@ -26,7 +26,7 @@ Guess what by default Rails apps uses Turbolinks :)
 This makes it super easy to create a web application (by the way rails is the most productive framework I know of) and mobile application.
 To create a mobile application we will just need to add one or to file to a template project.
 
-Turbolinks is used to power Basecamp mobile apps as explained [here](https://m.signalvnoise.com/hybrid-development-is-how-we-give-our-teams-of-three-superpowers/) and [here](https://m.signalvnoise.com/basecamp-3-for-ios-hybrid-architecture/)
+Turbolinks is used to power Basecamp mobile apps as explained [here](https://signalvnoise.com/svn3/hybrid-development-is-how-we-give-our-teams-of-three-superpowers/) and [here](https://signalvnoise.com/svn3/basecamp-3-for-ios-hybrid-architecture/)
 
 # Let's get started
 

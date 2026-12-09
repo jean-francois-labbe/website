@@ -63,8 +63,8 @@ Here is the list of technical blog I follow using [Feedly](https://feedly.com){:
 #### Web dev (mostly rails)
 *  [Martian Chronicles, Evil Martians’ team blog](https://evilmartians.com/chronicles){:target='_blank'}
 *  [Planet Argon Blog](https://blog.planetargon.com/){:target="_blank"}
-*  [Hongli Lai](https://www.joyfulbikeshedding.com/blog){:target="_blank"}
-*  [RubyTapas](https://www.rubytapas.com){:target="_blank"}
+*  [Hongli Lai](https://www.joyfulbikeshedding.com/){:target="_blank"}
+*  [Graceful.Dev (formerly RubyTapas)](https://graceful.dev/){:target="_blank"}
 *  [Tender Lovemaking](http://tenderlovemaking.com/){:target="_blank"}
 *  [BigBinary Blog](https://blog.bigbinary.com/){:target="_blank"}
 *  [A Fresh Cup](https://afreshcup.com/){:target="_blank"}
@@ -83,28 +83,25 @@ Here is the list of technical blog I follow using [Feedly](https://feedly.com){:
 *  [Cybertec](https://www.cybertec-postgresql.com/en/){:target="_blank"}
 *  [Speedshop - Ruby on Rails performance consulting](https://www.speedshop.co/){:target="_blank"}
 *  [kir shatrov](http://kirshatrov.com/){:target="_blank"}
-*  [Signal vs. Noise](https://m.signalvnoise.com){:target="_blank"}
+*  [Signal vs. Noise](https://signalvnoise.com/){:target="_blank"}
 *  [Justin Weiss](https://www.justinweiss.com/){:target="_blank"}
 *  [Haki Benita](https://hakibenita.com/){:target="_blank"}
 *  [The Pug Automatic](https://thepugautomatic.com/){:target="_blank"}
 *  [giant robots smashing into other giant robots](https://thoughtbot.com/blog){:target="_blank"}
-*  [Riding Rails](https://weblog.rubyonrails.org/){:target="_blank"}
+*  [Riding Rails](https://rubyonrails.org/blog/){:target="_blank"}
 *  [The Art of PostgreSQL](https://tapoueh.org/){:target="_blank"}
-*  [Timescale Blog](https://blog.timescale.com/){:target="_blank"}
+*  [Tiger Data blog (formerly Timescale)](https://www.tigerdata.com/blog){:target="_blank"}
 *  [Blog - James Mead](https://jamesmead.org/){:target="_blank"}
 *  [CodingItWrong.com](https://codingitwrong.com/){:target="_blank"}
 *  [The Engineering Manager](https://www.theengineeringmanager.com){:target="_blank"}
 *  [Human Coders News : Ruby](https://news.humancoders.com/t/ruby){:target="_blank"}
-*  [Everyday Rails](https://everydayrails.com/){:target="_blank"}
 *  [Random Errata](https://www.randomerrata.com/){:target="_blank"}
 *  [Plataformatec Blog](http://blog.plataformatec.com.br){:target="_blank"}
 *  [Vitaly Pushkar's personal blog](http://nywkap.com/){:target="_blank"}
 *  [I am Jonas](https://www.iamjonas.me/){:target="_blank"}
 *  [Idiosyncratic Ruby](https://idiosyncratic-ruby.com/index/){:target="_blank"}
-*  [Getaround Engineering](https://getaround.tech/){:target="_blank"}
 *  [The Life of a Radar](http://ryanbigg.com){:target="_blank"}
 *  [EnterpriseDB Blog](https://www.enterprisedb.com/){:target="_blank"}
-*  [The Carbon Emitter](https://blog.carbonfive.com){:target="_blank"}
 *  [Zach Holman](http://zachholman.com/){:target="_blank"}
 *  [Stories by Camille Fournier on Medium](https://medium.com/@skamille){:target="_blank"}
 *  [Posts on Jordan Lewis](https://jordanlewis.org/posts/){:target="_blank"}
@@ -118,35 +115,30 @@ Here is the list of technical blog I follow using [Feedly](https://feedly.com){:
 *  [urbanautomaton.com](http://urbanautomaton.com/){:target="_blank"}
 *  [Ruby News](https://www.ruby-lang.org/en/feeds/news.rss){:target="_blank"}
 *  [Rambling Code](https://www.ramblingcode.dev/){:target="_blank"}
-*  [Hawkins.io](https://www.hawkins.io/){:target="_blank"}
 *  [dankim.org](http://dankim.org){:target="_blank"}
 *  [Josh Software](https://blog.joshsoftware.com){:target="_blank"}
 *  [Blog - Sandi Metz](https://sandimetz.com/blog/){:target="_blank"}
-*  [Feltpresence.com](http://feltpresence.com){:target="_blank"}
+*  [Ryan Singer](https://www.ryansinger.co/){:target="_blank"}
 *  [Heroku](http://blog.heroku.com){:target="_blank"}
 *  [Articles](https://justinjackson.ca){:target="_blank"}
-*  [Scout APM](https://scoutapm.com/blog/rss/){:target="_blank"}
+*  [Scout APM](https://www.scoutapm.com/blog){:target="_blank"}
 *  [Brandon Hilkert](http://brandonhilkert.com/){:target="_blank"}
 *  [Postgres Weekly](https://postgresweekly.com/){:target="_blank"}
 *  [katafrakt's site](http://katafrakt.me//){:target="_blank"}
 *  [EquiValent](https://blog.eq8.eu/){:target="_blank"}
-*  [Andriy Buday](https://andriybuday.com){:target="_blank"}
 *  [Hi, we're Arkency](https://blog.arkency.com/){:target="_blank"}
 
 #### Entrepreneurship
 *  [Caleb Porzio](http://calebporzio.com/feed){:target="_blank"}
-*  [Know Your Team Blog](https://knowyourteam.com/blog){:target="_blank"}
 *  [Stories by Matt Wensing on Medium](https://medium.com/@mattwensing){:target="_blank"}
 *  [jonnyburch.com](https://jonnyburch.com/){:target="_blank"}
 *  [The Art of Product](https://artofproductpodcast.com){:target="_blank"}
 *  [Pieter Levels](https://levels.io/){:target="_blank"}
 *  [Customer-centric Growth by Lincoln Murphy](https://sixteenventures.com){:target="_blank"}
-*  [Miguel Piedrafita](https://miguelpiedrafita.com/articles){:target="_blank"}
 *  [JoshKaufman.net](https://joshkaufman.net){:target="_blank"}
 *  [The Bootstrapped Founder](https://thebootstrappedfounder.com){:target="_blank"}
 *  [Tuple](https://tuple.app/){:target="_blank"}
 *  [Esther derby associates, inc.](https://www.estherderby.com){:target="_blank"}
-*  [Think Fractional](https://thinkfractional.blog/){:target="_blank"}
 
 #### DevOps
 *  [High Scalability](https://highscalability.com/){:target="_blank"}
@@ -167,7 +159,6 @@ Here is the list of technical blog I follow using [Feedly](https://feedly.com){:
 
 #### Money
 *  [Of Dollars And Data](https://ofdollarsanddata.com){:target="_blank"}
-*  [Breaking The Market](https://breakingthemarket.com){:target="_blank"}
 
 #### Releases
 *  [Release notes from rails](https://github.com/rails/rails/releases){:target="_blank"}
