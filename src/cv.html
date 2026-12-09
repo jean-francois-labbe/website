@@ -5,6 +5,7 @@ layout: cv
 ---
 <div class="w-full">
   <div class="flex flex-col float-right print:hidden">
+  <a class="px-3 py-1 mb-2 text-center text-blue-800 bg-blue-100 rounded-left" href="/cv-en.html">English version</a>
   <button class="px-3 py-1 mb-2 text-blue-800 bg-blue-100 rounded-left" onclick="toggle_long_cv_elements(this)">Voir la version courte</button>
   <button class="px-3 py-1 text-blue-800 bg-blue-100 rounded-left" onclick="window.print()">
     <svg class="inline-block w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>Print This Page</button>
@@ -15,18 +16,18 @@ layout: cv
         <h1 class="text-2xl font-medium">
           Jean-François Labbé
         </h1>
-        <p class="text-xl font-medium">Lead Développeur full stack & Ingénieur DevOps</p>
+        <p class="text-xl font-medium">Lead développeur Ruby on Rails & Ingénieur DevOps</p>
         <p class="text-gray-500">35000 Rennes • France</p>
       </header>
 
       <section data-short-cv="hidden">
         <h2 class="mt-4 text-2xl font-medium text-gray-800">Compétences Techniques</h2>
         <p class="ml-4">
-          Programmation : Ruby, Ruby on rails, Java, Javascript, C, bash
+          Programmation : Ruby, Ruby on Rails, Hotwire (Turbo, Stimulus), Java, Javascript, C, bash
           <br>
-          DevOps : Linux, chef, vagrant, ansible, docker, rancher, git, heroku, nginx, newrelic, rollbar
+          DevOps : Linux, docker, kubernetes, ansible, chef, vagrant, git, heroku, nginx, newrelic, rollbar
           <br>
-          Data : Postgresql/TimescaleDB, Redis, Elasticsearch, MongoDB
+          Data : Postgresql/TimescaleDB, Redis, RabbitMQ, Sidekiq, Elasticsearch, MongoDB
           <br>
           Outils : Git/Github/Gitlab, Jenkins, vagrant/docker, déploiement continu, ShapeUp / SCRUM
         </p>
@@ -53,6 +54,10 @@ layout: cv
           2009 - ESEO - Ingénieur informatique et électronique
         </h3>
         Spécialité Systèmes Embarqués et Automatismes
+        <h3 class="mt-3 mb-1 text-xl text-blue-800">
+          2004 - Lycée Les Rimains - Baccalauréat Sciences et Techniques Industrielles
+        </h3>
+        Génie électrotechnique et électronique
       </section>
       <h2 class="mt-4 text-2xl font-medium text-gray-800">
         Certifications
@@ -69,11 +74,30 @@ layout: cv
       </h2>
       <section class="ml-4">
         <h3 class="mt-3 mb-1 text-xl text-blue-800">
+          Lead développeur Ruby on Rails - <span class="text-base text-gray-500">Nobi, via JFLab, depuis février 2022</span>
+        </h3>
+        <article class="ml-4">
+          <p>
+            Je dirige le développement de la plateforme Ruby on Rails derrière les lampes intelligentes de Nobi pour les seniors.
+          </p>
+          <p class="text-sm text-gray-500">
+            Outils: Ruby on Rails, Hotwire, Postgresql, RabbitMQ, Redis, Sidekiq, Docker, Kubernetes
+          </p>
+        </article>
+        <h3 class="mt-3 mb-1 text-xl text-blue-800">
+          Contributeur Ruby on Rails - <span class="text-base text-gray-500">Depuis 2020</span>
+        </h3>
+        <article class="ml-4">
+          <p>
+            <a class="text-blue-500 hover:underline" href="https://contributors.rubyonrails.org/contributors/jean-francois-labbe/commits">11 commits</a>, principalement de la documentation, et la définition d'enums avec des valeurs symboles.
+          </p>
+        </article>
+        <h3 class="mt-3 mb-1 text-xl text-blue-800">
           Freelance DevOps et lead développeur web - <span class="text-base text-gray-500">JFLab Depuis Juillet 2018</span>
         </h3>
         <article class="ml-4">
           <h4 class="text-lg font-medium">
-            Développement et maintenance d’applications en Ruby On Rails dans un context industrialisé
+            Développement et maintenance d’applications en Ruby on Rails dans un contexte industrialisé
           </h4>
           <ul class="pl-8 list-disc">
             <li>
@@ -87,7 +111,7 @@ layout: cv
             </li>
           </ul>
           <p class="text-sm text-gray-500">
-            Outils: Ruby On Rails, Postgresql, Mysql, Elasticsearch, Redis, Tailwindcss, Bootstrap,
+            Outils: Ruby on Rails, Postgresql, Mysql, Elasticsearch, Redis, Tailwindcss, Bootstrap,
             StimulusJs, Heroku, Docker, Github, CircleCi, ScoutAPM, Rollbar
           </p>
         </article>
